@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Turner - Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">Page Turner</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="details.html">Book Details</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="orders.html">My Orders</a>
+      <a href="admin.html" class="active">Admin</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Admin Dashboard</h1>
+
+    <h2>Add Book</h2>
+    <form id="adminBookForm" class="admin-form">
+      <label for="bookTitleInput">Title</label>
+      <input type="text" id="bookTitleInput" required />
+
+      <label for="bookAuthorInput">Author</label>
+      <input type="text" id="bookAuthorInput" required />
+
+      <label for="bookCategoryInput">Category</label>
+      <select id="bookCategoryInput">
+        <option value="Romance">Romance</option>
+        <option value="Drama">Drama</option>
+        <option value="Thriller">Thriller</option>
+      </select>
+
+      <label for="bookPriceInput">Price</label>
+      <input type="number" id="bookPriceInput" step="0.01" required />
+
+      <label for="bookStockInput">Stock</label>
+      <input type="number" id="bookStockInput" required />
+
+      <button type="submit" class="btn">Add Book</button>
+    </form>
+
+    <h2>Books & Inventory</h2>
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="adminBooksBody"></tbody>
+    </table>
+
+    <h2>Orders</h2>
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Order</th>
+          <th>Date</th>
+          <th>Total</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#1042</td>
+          <td>Nov 28, 2026</td>
+          <td>$31.99</td>
+          <td>
+            <select>
+              <option value="Processing">Processing</option>
+              <option value="Shipped">Shipped</option>
+              <option value="Delivered">Delivered</option>
+            </select>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

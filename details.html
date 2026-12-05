@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Turner - Book Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">Page Turner</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="details.html" class="active">Book Details</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="orders.html">My Orders</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="details">
+      <img id="bookImg" src="book4.JPG" alt="Book Cover" class="details-img" />
+
+      <div>
+        <h1 id="bookTitle">It ends with us</h1>
+        <div class="meta" id="bookMeta">by Colleen Hoover · Romance · 384 pages</div>
+
+        <p class="desc" id="bookDesc">
+          Lily Bloom moves to Boston to start a new life and open her own business,
+          only to face difficult choices about love, resilience, and breaking old cycles.
+        </p>
+
+        <div class="price" id="bookPrice" style="font-size: 20px;">$12.99</div>
+        <p id="bookStock" style="color: #15803d; font-weight: bold; font-size: 14px; margin-bottom: 14px;">
+          In Stock (24 available)
+        </p>
+
+        <label for="qty">Quantity</label>
+        <input id="qty" type="number" min="1" value="1" class="qty-input" />
+
+        <div class="actions">
+          <button type="button" id="detailsAddBtn" class="btn">Add to Cart</button>
+          <a href="catalog.html" class="btn btn-outline">Back to Catalog</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

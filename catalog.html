@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Turner - Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">Page Turner</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="catalog.html" class="active">Catalog</a>
+      <a href="details.html">Book Details</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="orders.html">My Orders</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Book Catalog</h1>
+
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search by title or author" />
+      <select id="categorySelect">
+        <option value="all">All categories</option>
+        <option value="Romance">Romance</option>
+        <option value="Drama">Drama</option>
+        <option value="Thriller">Thriller</option>
+      </select>
+    </div>
+
+    <div class="grid" id="booksGrid">
+      <div class="card" data-title="It ends with us" data-author="Colleen Hoover" data-category="Romance">
+        <img src="book4.JPG" alt="It ends with us" class="book-img" />
+        <div class="card-body">
+          <div class="title">It ends with us</div>
+          <div class="author">Colleen Hoover</div>
+          <div class="price">$12.99</div>
+          <a href="details.html?book=1" class="btn">View</a>
+          <button type="button" class="btn btn-outline add-cart-btn" data-id="1">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card" data-title="The fault in our stars" data-author="John Green" data-category="Drama">
+        <img src="book1.JPG" alt="The fault in our stars" class="book-img" />
+        <div class="card-body">
+          <div class="title">The fault in our stars</div>
+          <div class="author">John Green</div>
+          <div class="price">$9.50</div>
+          <a href="details.html?book=2" class="btn">View</a>
+          <button type="button" class="btn btn-outline add-cart-btn" data-id="2">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card" data-title="The way I used to be" data-author="Amber Smith" data-category="Drama">
+        <img src="book2.JPG" alt="The way I used to be" class="book-img" />
+        <div class="card-body">
+          <div class="title">The way I used to be</div>
+          <div class="author">Amber Smith</div>
+          <div class="price">$14.00</div>
+          <a href="details.html?book=3" class="btn">View</a>
+          <button type="button" class="btn btn-outline add-cart-btn" data-id="3">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="card" data-title="Never lie" data-author="Freida McFadden" data-category="Thriller">
+        <img src="book3.JPG" alt="Never lie" class="book-img" />
+        <div class="card-body">
+          <div class="title">Never lie</div>
+          <div class="author">Freida McFadden</div>
+          <div class="price">$11.25</div>
+          <a href="details.html?book=4" class="btn">View</a>
+          <button type="button" class="btn btn-outline add-cart-btn" data-id="4">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <p id="noResults" style="display: none; color: #64748b; margin-top: 16px;">
+      No books found matching your search.
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
