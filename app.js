@@ -43,9 +43,41 @@ const catalogBooks = {
     stock: 8,
     img: "book3.JPG",
     desc: "Newlyweds Tricia and Ethan are searching for the house of their dreams, but when they get stranded in a remote manor, dark secrets begin to surface."
+  },
+  "5": {
+    id: "5",
+    title: "The Housemaid",
+    author: "Freida McFadden",
+    category: "Thriller",
+    pages: "336 pages",
+    price: 12.50,
+    stock: 14,
+    img: "book5.JPG",
+    desc: "Millie takes a job as a live-in housemaid for a wealthy family, hoping for a fresh start, only to discover dangerous secrets behind closed doors."
+  },
+  "6": {
+    id: "6",
+    title: "Atomic Habits",
+    author: "James Clear",
+    category: "Self-Help",
+    pages: "320 pages",
+    price: 14.99,
+    stock: 20,
+    img: "book6.JPG",
+    desc: "A practical guide on how small daily habits compound over time to create big improvements in life, work, and mindset."
+  },
+  "7": {
+    id: "7",
+    title: "The Summer I Turned Pretty",
+    author: "Jenny Han",
+    category: "Romance",
+    pages: "276 pages",
+    price: 11.99,
+    stock: 16,
+    img: "book7.JPG",
+    desc: "Belly looks forward to every summer at Cousins Beach with Conrad and Jeremiah, until one summer changes her relationships forever."
   }
 };
-
 // Cart helpers
 function getCart() {
   return JSON.parse(localStorage.getItem("pageTurnerCart")) || [];
